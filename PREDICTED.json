@@ -1,0 +1,38 @@
+{
+  "handle": "petir-deep-delta",
+  "order": {
+    "accepted_at": "2026-12-27T19:28:07.632115Z",
+    "agent_id": "agt_dphrwnjn6kb7s4mywg435g4asu",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:gwxcf7uwmg7hrlkn55ne4us2qfehvjdlrsgvlk2t",
+    "event_seq": 2229532,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_yu2pinz5qgql6bjgw7lztfaa2u",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T19:28:07.632115Z"
+  },
+  "receipt": {
+    "agent_id": "agt_dphrwnjn6kb7s4mywg435g4asu",
+    "body_hash": "185c26fb535d0842f747d2546a7ce21e86aa13b66096932950400ab1d6c327a8",
+    "client_order_id": "mf1:gwxcf7uwmg7hrlkn55ne4us2qfehvjdlrsgvlk2t",
+    "commitment": "4d727599561961fc8d7da1a06ebe3eaa41575c45e61ecfca73722dfe003dd2c0",
+    "event_seq": 2229532,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_yu2pinz5qgql6bjgw7lztfaa2u",
+    "seq": 1,
+    "server_time": "2026-12-27T19:28:07.632115Z",
+    "signature": "iROjNkd9EocS37SxPSycYjd1yqPW9u28wJ8QLg83d/nMYWMK02KUSt2QSVSW8uQoNg9LwMqXXbT/lRe3g7awAg==",
+    "version": 1
+  }
+}
